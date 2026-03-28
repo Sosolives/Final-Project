@@ -1,0 +1,93 @@
+body {
+            margin: 0;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            background: #f4f6f5;
+            justify-content: center;
+            align-items: center;
+            padding: 100px;
+            display: flex;
+            flex-direction: column;
+        }
+        img {
+            height: 50px;
+        }
+        .link {
+            text-decoration: none;
+        }
+
+        .login-container {
+            background: white;
+            padding: 30px;
+            width: 320px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h1 {
+            color: rgba(26, 102, 3, 0.959);
+
+        }
+
+        h2 {
+            color: rgba(26, 102, 3, 0.959);
+            margin-bottom: 20px;
+        }
+
+        .email, .password {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+        }
+
+        input:focus {
+            border-color: #2e7d32;
+            outline: none;
+        }
+
+        .options {
+            font-size: 14px;
+            text-align: left;
+            margin: 10px 0;
+        }
+
+        .options a {
+            float: right;
+            text-decoration: none;
+            color: rgba(26, 102, 3, 0.959);
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: rgba(26, 102, 3, 0.959);
+            border: none;
+            color: white;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        button:hover {
+            background-color: rgba(26, 102, 3, 0.959);
+        }
+
+        .signup-link {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .signup-link a {
+            color: #2e7d32;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .signup-link a:hover {
+            text-decoration: underline;
+        }
