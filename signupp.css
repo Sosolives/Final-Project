@@ -53,4 +53,47 @@ button {
             border-radius: 25px;
             cursor: pointer;
             font-weight: 600;
-        }
+}
+
+
+@media (max-width: 768px) {
+
+   
+    body {
+        padding: 20px;
+    }
+
+   
+    .signup-container {
+        width: 100%;
+        max-width: 320px;
+        padding: 30px;
+    }
+
+   
+    img {
+        height: 45px;
+    }
+
+  
+    h1 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+  
+    .fullname, .email, .password {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+   
+    button {
+        padding: 10px;
+        font-size: 14px;
+    }
+}

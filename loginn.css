@@ -91,3 +91,61 @@ body {
         .signup-link a:hover {
             text-decoration: underline;
         }
+
+        @media (max-width: 768px) {
+
+    
+    body {
+        padding: 20px;
+    }
+
+    
+    .login-container {
+        width: 100%;
+        max-width: 320px;
+        padding: 20px;
+    }
+
+    
+    img {
+        height: 40px;
+    }
+
+    h1 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    
+    .email, .password {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+   
+    .options {
+        font-size: 12px;
+    }
+
+    .options a {
+        float: none;          
+        display: block;
+        text-align: right;
+        margin-top: 5px;
+    }
+
+  
+    button {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+   
+    .signup-link {
+        font-size: 12px;
+    }
+}

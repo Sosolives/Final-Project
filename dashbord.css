@@ -98,4 +98,85 @@ body {
         color: #555;
     }
 
+    @media (max-width: 768px) {
+
+    /* Stack layout vertically */
+    .container {
+        flex-direction: column;
+        height: auto;
+    }
+
+   
+    .sidebar {
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        max-width: 95%;
+    }
+
     
+    .sidebar h2 {
+        margin: 0;
+        font-size: 18px;
+    }
+
+    .sidebar a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+
+    
+    .sidebar {
+        flex-wrap: wrap;
+    }
+
+    
+    .sidebar a {
+        display: inline-block;
+    }
+
+    .topbar {
+        flex-direction: row;
+        padding: 10px;
+    }
+
+    .topbar .user {
+        gap: 5px;
+        font-size: 14px;
+    }
+
+    img {
+        height: 40px;
+    }
+
+  
+    .content {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+   
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .card {
+        padding: 10px;
+    }
+
+    .card h3 {
+        font-size: 14px;
+    }
+
+    .card p {
+        font-size: 12px;
+    }
+}

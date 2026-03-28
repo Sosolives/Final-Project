@@ -101,3 +101,35 @@ footer {
     padding: 20px;
     text-align: center;
 }
+
+@media (max-width: 768px) {
+
+ 
+    nav {
+        display: flex;
+        flex-direction: row;  
+        justify-content: center;
+        flex-wrap: wrap;       
+        gap: 10px;
+    }
+
+    nav a ul {
+        font-size: 12px;       
+    }
+
+   
+    img {
+        width: 50px;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+    .container {
+        padding: 10px;
+    }
+
+    a {
+        font-size: 12px;
+    }
+}
